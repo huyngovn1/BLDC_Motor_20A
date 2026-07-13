@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=12V Pin=C27-1
+Removed Pin From Net: NetName=GND Pin=C27-2
+Removed Member From Class: ClassName=doantotnghiep3 Member=C27
+Added Pin To Net: NetName=VDD Pin=P1-1
+Added Pin To Net: NetName=VDD Pin=P2-1
+Added Room: Name=doantotnghiep3

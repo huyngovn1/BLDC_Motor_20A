@@ -1,0 +1,21 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: doantotnghiep3.PcbDoc   5/10/2026  2:50:48 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : doantotnghiep3.TXT
+ASCII RectHoles File : doantotnghiep3-RectHoles.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      16mil (0.399mm)                                           Round             153       PTH        17.13inch (435.06mm)
+T2      16mil (0.399mm)                                           Rectangle         4         PTH        7.43inch (188.84mm)
+T3      30mil (0.762mm)                                           Round             1         PTH        0.00inch (0.00mm)
+T4      30mil (0.762mm)                                           Rectangle         1         PTH        0.28inch (7.24mm)
+T5      32mil (0.813mm)                                           Round             6         PTH        1.58inch (40.13mm)
+T6      35mil (0.899mm)                                           Round             10        PTH        3.09inch (78.36mm)
+T7      118mil (3mm)                                              Round             7         PTH        6.94inch (176.33mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              182
+
+Total Processing Time (hh:mm:ss) : 00:00:00

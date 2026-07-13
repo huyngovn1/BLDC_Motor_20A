@@ -1,0 +1,23 @@
+Bill of Material for ,,,,
+On 5/10/2026 at 1:43:39 PM,,,,
+,,,,
+Comment,Pattern,Quantity,Components,
+,,,,
+103,tu 0805,1,C4,Dán
+104,tu 0805,7,"C3, C9, C10, C13, C14, C15, C16",Dán
+106,tu 0805,3,"C7, C11, C18",Dán
+10K,tro smd 0805,6,"R1, R3, R4, R10, R11, R15",Dán
+1k,tro smd 0805,1,R8,Dán
+1u,tu 0805,3,"C8, C12, C19",Dán
+226,tu 1206,8,"C1, C5, C6, C22, C23, C24, C25, C26",Dán
+22pF,tu 0805,2,"C17, C20",Dán
+33,tro smd 0805,6,"R5, R6, R7, R9, R13, R14",Dán
+33K,tro smd 0805,1,R2,Dán
+680K,tro smd 0805,1,R12,Dán
+8Mhz,Thach Anh 2 chan SMD5032,1,Y1,Crystal For all Crystal 2pin.
+AMS1117-3.3V,SOT223,1,AMS1,Dán
+INA219AID,SOIC127P599X175-8N,1,U2,26-V 12-bit I2C output digital power monitor
+IR2101S,SOIC127P600X175-8N,3,"U3, U4, U6",Half-Bridge Gate Driver IC Non-Inverting 8-SOIC
+IRLR7843PBF,TO229P990X239-3_4N,6,"Q1, Q2, Q3, Q4, Q5, Q6",RoHS Compliant
+LED 0805,LED-0805-Yellow,1,L2,Dán
+STM32F103xx_LQFP48,STM32_LQPF48,1,U5,

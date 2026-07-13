@@ -1,0 +1,29 @@
+Output: Gerber Files
+Type  : Gerber
+From  : Variant [[No Variations]] of Project [doantotnghiep3.PrjPcb]
+   Generated File[doantotnghiep3.GTL]
+   Generated File[doantotnghiep3.G1]
+   Generated File[doantotnghiep3.G2]
+   Generated File[doantotnghiep3.GBL]
+   Generated File[doantotnghiep3.GPB]
+   Generated File[doantotnghiep3.GPT]
+   Generated File[doantotnghiep3.GTO]
+   Generated File[doantotnghiep3.GTP]
+   Generated File[doantotnghiep3.GTS]
+   Generated File[doantotnghiep3.GBS]
+   Generated File[doantotnghiep3.GBP]
+   Generated File[doantotnghiep3.GBO]
+   Generated File[doantotnghiep3.GKO]
+   Generated File[doantotnghiep3.GM1]
+   Generated File[doantotnghiep3.GM6]
+   Generated File[doantotnghiep3.GM13]
+   Generated File[doantotnghiep3.GM15]
+   Generated File[doantotnghiep3.RUL]
+   Generated File[doantotnghiep3.EXTREP]
+   Generated File[doantotnghiep3.REP]
+
+
+Files Generated   : 20
+Documents Printed : 0
+
+Finished Output Generation At 3:31:11 PM On 5/10/2026

@@ -1,0 +1,5 @@
+Added Component: Designator=Cn(TU HOA 10mm)
+Added Pin To Net: NetName=12V Pin=Cn-1
+Added Pin To Net: NetName=GND Pin=Cn-2
+Added Member To Class: ClassName=doantotnghiep3 Member=Component Cn 680u
+Added Room: Name=doantotnghiep3
